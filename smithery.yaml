@@ -1,0 +1,15 @@
+runtime: "container"
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    required:
+      - apiKey
+    properties:
+      apiKey:
+        type: string
+        title: Muapi API Key
+        description: Your API key from muapi.ai/access-keys
+        format: password
+  exampleConfig:
+    apiKey: "your_muapi_key_here"

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kling": {
+      "command": "python",
+      "args": ["/absolute/path/to/kling-5-mcp/mcp_stdio.py"],
+      "env": {
+        "MUAPI_API_KEY": "${MUAPI_API_KEY}"
+      }
+    }
+  }
+}

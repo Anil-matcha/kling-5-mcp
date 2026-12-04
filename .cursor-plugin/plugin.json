@@ -1,0 +1,13 @@
+{
+  "name": "kling-mcp",
+  "description": "Generate Kling videos (live Kling 4.0 endpoints today; Kling 5.0 is an unconfirmed watchlist) through Muapi from Cursor and other MCP clients.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Muapi",
+    "url": "https://muapi.ai"
+  },
+  "homepage": "https://muapi.ai/kling-5",
+  "repository": "https://github.com/Anil-matcha/kling-5-mcp",
+  "license": "MIT",
+  "categories": ["AI", "Video Generation", "MCP"]
+}
